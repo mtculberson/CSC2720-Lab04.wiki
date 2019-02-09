@@ -1,10 +1,10 @@
-Data Structures 2720
+# Data Structures 2720
 
-Lab 04
+## Lab 04
 
-DUE: February 13, 2019 11:59pm
+## DUE: February 13, 2019 11:59pm
 
-Problem 1:
+### Problem 1:
 
 Create a method called toCamelCase that accepts a string as an input and outputs that string in camelCase.
 
@@ -28,7 +28,7 @@ one
 
 “perhapsIHaveWrittenASentenceLikeThisOne”
 
-Problem 2:
+### Problem 2:
 
 You’re on a treasure hunt through a series of caves deep in the jungle. You are equipped with a certain number of flashlights, capable of finding specific treasures depending on the flashlight’s integer value.
 
