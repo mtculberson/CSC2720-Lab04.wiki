@@ -12,17 +12,11 @@ This must be achieved recursively. The method does not have to handle punctuatio
 
 Example
 
-input:
+Input:
 
-“ pErHaPs I hAVe wRitten
+“ pErHaPs I hAVe wRitten a Sentence LiKE this one “
 
 Output:
-
-a Sentence LiKE this
-
-one
-
-“
 
 “perhapsIHaveWrittenASentenceLikeThisOne”
 
@@ -34,13 +28,10 @@ PLEASE SEE EXAMPLE BELOW FOR STRUCTURE AND HELP
 
 How this works:
 
-1.Create a random series of caves (integer array). There must be between 1 and 10 caves.
-
-2.Fill each cave with a treasure (an integer between 1 and 9).
-
-3.Randomly decide how many flashlights to take(integer array). You will take between 1 and 4 flashlights.
-
-4.Randomly choose which flashlights to take. Flashlights will be represented by an integer value between 1 and 1,000,000.
+1. Create a random series of caves (integer array). There must be between 1 and 10 caves.
+2. Fill each cave with a treasure (an integer between 1 and 9).
+3. Randomly decide how many flashlights to take(integer array). You will take between 1 and 4 flashlights.
+4. Randomly choose which flashlights to take. Flashlights will be represented by an integer value between 1 and 1,000,000.
 
 Can this flashlight find that treasure?:
 
@@ -65,7 +56,5 @@ After you’re done, this is the output that should be produced: How to submit:
 ![pic 2](https://i.imgur.com/B4HE4wa.jpeg)
 
 1. All work done in one .java file
-
 2. Submit that .java file
-
 3. Also submit a screenshot of your code and output
