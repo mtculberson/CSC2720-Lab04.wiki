@@ -1,8 +1,6 @@
-# Data Structures 2720
+# Data Structures 2720 - Lab 04
 
-## Lab 04
-
-## DUE: February 13, 2019 11:59pm
+DUE: February 13, 2019 11:59pm
 
 ### Problem 1:
 
